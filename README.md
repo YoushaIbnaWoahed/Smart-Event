@@ -4,8 +4,6 @@ A software analysis and design project for a web platform that helps universitie
 
 > **Note:** This repository contains the requirements, design diagrams, report and presentations. It does not contain an implementation.
 
-Course: SE231, Software Analysis and Design Project, Daffodil International University (Summer 2025).
-
 ## The problem
 
 Event organization is often scattered across emails, chats and spreadsheets. Smart Event proposes a single platform to improve communication, scheduling and resource allocation, and to reduce booking conflicts.
