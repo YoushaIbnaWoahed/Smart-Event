@@ -48,4 +48,4 @@ Event organization is often scattered across emails, chats and spreadsheets. Sma
 
 ## Author
 
-Akand Md. Yousha Ibna Woahed
+[Akand Md. Yousha Ibna Woahed](https://github.com/YoushaIbnaWoahed)
